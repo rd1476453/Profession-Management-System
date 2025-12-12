@@ -1,0 +1,43 @@
+body {
+  background: black;
+  color: white;
+  font-family: Arial;
+  padding: 20px;
+}
+
+.form-container {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 20px;
+}
+
+.form-container input {
+  width: 200px;
+  padding: 8px;
+}
+
+button {
+  padding: 10px 20px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+#message {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.employee-card {
+  border: 1px solid white;
+  padding: 15px;
+  margin: 10px 0;
+  width: 400px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.delete-btn {
+  background: red;
+  padding: 5px 10px;
+  cursor: pointer;
+}
